@@ -6,7 +6,7 @@ from openai import OpenAI
 from pypdf import PdfReader
 
 PROMPT = (
-    "Extarct supplier_name, supplier_tax_id, invoice_number, issue_date (ISO), net_total, "
+    "Extract supplier_name, supplier_tax_id, invoice_number, issue_date (ISO), net_total, "
     "vat_lines (each with rate and amount) and gross_total from this invoice. Answer with JSON only.\n\n{text}"
 )
 
