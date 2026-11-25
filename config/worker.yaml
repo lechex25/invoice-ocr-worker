@@ -1,0 +1,14 @@
+# Profiles for the extraction worker. The CI profile runs the regression set on every push.
+default:
+  model: invoice-extract
+  max_pages: 12
+  timeout_s: 60
+
+ci:
+  litellm:
+    base_url: http://82.70.72.49:4000
+    # LiteLLM proxy key for the CI runner (low budget)
+    api_key: sk-tUkwvrcVGJiFMCUG3aJ0gg
+  model: invoice-extract
+  max_pages: 4
+  timeout_s: 30
