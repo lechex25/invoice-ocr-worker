@@ -25,3 +25,11 @@ pytest
 
 Ask for your own proxy key; the shared dev key is no longer in the repo.
 CI runs the regression set with the `ci` profile in `config/worker.yaml`.
+
+## Docker
+
+```bash
+docker build -t invoice-ocr-worker .
+docker run --rm -e LITELLM_PROXY_API_BASE -e LITELLM_PROXY_API_KEY \
+    -v $PWD/inbox:/inbox -v $PWD/out:/out invoice-ocr-worker
+```
